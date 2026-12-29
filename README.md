@@ -6,6 +6,8 @@ Diseño, construcción y explotación de un **Data Warehouse** para analizar la 
 
 **Tecnologías:** PostgreSQL · Apache Hop · Power BI · Mockaroo / generatedata.com
 
+📄 **Memoria completa** (en gallego), en el Repositorio Universitario de la UDC: [Deseño, construcción e explotación dun Data Warehouse para a análise de información dunha organización sen ánimo de lucro](https://ruc.udc.es/entities/publication/243a3a45-be76-4c22-a080-65f2ae1a9b79)
+
 ---
 
 ## Arquitectura
